@@ -748,7 +748,7 @@ a.nav-link-primary:hover {
   background: url(../assets/branding-images/Horse-smaller.gif);
   background-repeat: no-repeat;
   background-position: center center;
-  background-size: 50%;
+  background-size: 40%;
 }
 
 .hero-icon {
@@ -1673,7 +1673,7 @@ to keep your styles reusable and consistent.
 
   /* Column 1: Tagline/Message */
   .footer-tagline {
-    grid-column: 2/ 3;
+    grid-column: 2 / 3;
     grid-row: 1 / 2;
   }
 
