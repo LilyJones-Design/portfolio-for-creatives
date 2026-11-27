@@ -110,7 +110,7 @@
   --color-accent-secondary: #4d98c5;
   --color-overlay-primary: rgba(11, 70, 141, 0.5);
   --color-highlight: rgb(255, 187, 27);
-  --color-fallback: #ff057c; /* Fallback color for glitch effect on 404 page */
+  --color-fallback: #4d98c5; /* Fallback color for glitch effect on 404 page */
   /* Backgrounds */
   --color-bg: #fdfdfd;
   --color-bg-about: #f5f5f5;
@@ -133,7 +133,7 @@
   /* Link States */
   --color-link: #4d98c5;
   --color-link-hover: #111;
-  --color-link-visited: #484a4c;
+  --color-link-visited: #066497;
   /* Navigation */
   --color-nav-link: #4d98c5;
   --color-nav-link-hover: #111;
@@ -146,7 +146,7 @@
   --color-bg-project-description: #f5f5f5;
   --color-bg-sidebar-project: transparent;
   --color-bg-sidebar-work: lemonchiffon;
-  --color-gradient-hero: linear-gradient(90deg, #ff00ff, #00ffff);
+  --color-gradient-hero: linear-gradient(90deg, #4d98c5, #83c6ef);
   --color-gradient-project-details: linear-gradient(
     -225deg,
     #ff057c 0%,
@@ -156,7 +156,7 @@
   /* Special Elements */
   --color-icon-heart: darkred;
   --color-text-holding-footer: #f8f8ff;
-  --color-bg-selection: #4d98c5;
+  --color-bg-selection: #a7dbfb;
   --color-shadow-stroke: rgba(0, 0, 0, 0.4);
   /* Assets */
   --image-noise-texture: url(/assets/temp/noise.svg);
