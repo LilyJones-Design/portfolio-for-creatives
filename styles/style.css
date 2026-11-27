@@ -792,9 +792,6 @@ a.nav-link-primary:hover {
   background-size: 50%; */
 }
 
-.hero-headline-shorter {
-}
-
 /*
 
  ██████  ██████  ███    ███ ██████   ██████  ███    ██ ███████ ███    ██ ████████ ███████ 
@@ -1422,8 +1419,33 @@ For common layout or effects, continue using the base utility classes
 to keep your styles reusable and consistent.
 */
 
-.play-page {
-  /* Add page-specific layout or container styles here */
+.play-page .flicker-image {
+  opacity: 1;
+}
+
+.play-page .flicker-image:hover {
+  animation: flicker 0.8s ease-out 1;
+}
+
+@keyframes flicker {
+  0% {
+    opacity: 1;
+  }
+  8% {
+    opacity: 0.3;
+  }
+  14% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 0.5;
+  }
+  28% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
 /*

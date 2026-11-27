@@ -35,7 +35,7 @@
 }
 
 .masonry-item:hover img {
-  opacity: 0.75;
+  opacity: 1;
 }
 
 /* 📱 Masonry layout for tablets
