@@ -1248,6 +1248,13 @@ a.nav-link-primary:hover {
   margin-bottom: 1rem; /* Space below the description */
 }
 
+.one-fifth,
+.one-quarter,
+.one-third,
+.one-half,
+.two-thirds {
+  width: 100%;
+}
 /* Column styles for one-column, two-column and four-column layouts (mobile-first) */
 .col-1,
 .col-2,
@@ -1626,6 +1633,21 @@ to keep your styles reusable and consistent.
     padding-right: var(--padding-ultra);
   }
 
+  .one-fifth {
+    width: 20%;
+  }
+  .one-quarter {
+    width: 25%;
+  }
+  .one-third {
+    width: 33.333%;
+  }
+  .one-half {
+    width: 50%;
+  }
+  .two-thirds {
+    width: 66.666%;
+  }
   .error-404 {
     font-size: 5rem;
   }

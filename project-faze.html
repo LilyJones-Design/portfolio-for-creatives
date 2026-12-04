@@ -164,6 +164,38 @@
           />
         </figure>
 
+        <section class="full-width-section-content flex-row padding-medium">
+          <div class="one-third padding-medium">
+            one-third
+            <figure class="project-image">
+              <img
+                onmouseover="animationIn1()"
+                onmouseout="animationOut1()"
+                src="assets/faze/Normal-Item-default.png"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                alt="Describe your project"
+                id="axi-pulse"
+              />
+            </figure>
+          </div>
+          <div class="two-thirds padding-medium">
+            two-thirds
+            <figure class="project-image">
+              <img
+                onmouseover="animationIn2()"
+                onmouseout="animationOut2()"
+                src="assets/faze/Special-Item-Wide-default.png"
+                width="1920"
+                height="1080"
+                loading="lazy"
+                alt="Describe your project"
+                id="maelstrom-bundle"
+              />
+            </figure>
+          </div>
+        </section>
         <div class="project-image-container">
           <li class="masonry-item">
             <figure class="project-image">
@@ -439,6 +471,30 @@
       };
 
       window.addEventListener("scroll", myScrollFunc);
+    </script>
+    <script>
+      function animationIn1() {
+        document.getElementById("axi-pulse").src =
+          "assets/faze/Normal-Item-hover.png";
+        document.getElementById("axi-pulse").alt = "animationIn";
+      }
+
+      function animationOut1() {
+        document.getElementById("axi-pulse").src =
+          "assets/faze/Normal-Item-default.png";
+        document.getElementById("axi-pulse").alt = "animationOut";
+      }
+      function animationIn2() {
+        document.getElementById("maelstrom-bundle").src =
+          "assets/faze/Special-Item-Wide-default.png";
+        document.getElementById("maelstrom-bundle").alt = "animationIn";
+      }
+
+      function animationOut2() {
+        document.getElementById("maelstrom-bundle").src =
+          "assets/faze/Special-Item-WIde-hover.png";
+        document.getElementById("maelstrom-bundle").alt = "animationOut";
+      }
     </script>
   </body>
 </html>
