@@ -844,6 +844,19 @@ a.nav-link-primary:hover {
   margin: 1rem;
 }
 
+/* BUTTON STYLE */
+
+.basic-button {
+  color: var(--color-accent-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.5rem;
+  border-color: #4d98c5;
+  border-width: 2px;
+  border-style: solid;
+}
+
 /* 
 
 ██     ██  ██████  ██████  ██   ██     ██████   █████   ██████  ███████ 
@@ -1414,7 +1427,7 @@ a.nav-link-primary:hover {
 /* A great 404 page is a chance to leave a memorable impression when visitors land on a page that doesn't exist. Consider customizing this page to be more engaging, humorous, or on-brand with your site. Check out error.css for the gradient and glitch effect. */
 
 .error-headline-wrapper {
-  width: 85%;
+  width: 90%;
   display: flex;
   flex-direction: column;
   flex: 1;
