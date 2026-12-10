@@ -115,6 +115,7 @@
   --color-bg: #fdfdfd;
   --color-bg-about: #f5f5f5;
   --color-bg-footer: #f5f5f5;
+  --color-bg-dark: #080214;
   --color-bg-holding-page: rgba(255, 255, 255, 0.6);
   /* Headings */
   --h1-color: #010f17;
@@ -536,7 +537,7 @@ sup {
 }
 
 .hero-headline-shorter {
-  color: var(--color-text-primary);
+  color: var(--color-accent-primary);
   max-width: 30ch;
   font-size: 9vw;
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
@@ -748,7 +749,7 @@ a.nav-link-primary:hover {
   background: url(../assets/branding-images/Horse-smaller.gif);
   background-repeat: no-repeat;
   background-position: center center;
-  background-size: 40%;
+  background-size: 35%;
 }
 
 .hero-icon {
@@ -816,6 +817,17 @@ a.nav-link-primary:hover {
   align-items: center;
   justify-content: center;
   background: var(--color-bg);
+  margin-bottom: 1rem;
+}
+
+.full-width-section-dark {
+  width: 100%;
+  min-height: 80vh; /* Takes up most of the screen height */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-dark);
   margin-bottom: 1rem;
 }
 
@@ -976,7 +988,6 @@ a.nav-link-primary:hover {
   padding: 0.025rem;
 }
 .project-img:hover {
-  border: 2px solid var(--color-accent-secondary);
   padding: 0.125rem;
 }
 
@@ -1779,7 +1790,7 @@ to keep your styles reusable and consistent.
 
   /* Column 1: Tagline/Message */
   .footer-tagline {
-    grid-column: 2 / 3;
+    grid-column: 1 / 2;
     grid-row: 1 / 2;
   }
 
