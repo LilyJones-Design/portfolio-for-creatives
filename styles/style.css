@@ -1134,6 +1134,10 @@ hr {
   font-size: 1.3rem;
 }
 
+.about-quote {
+  max-width: 40ch;
+}
+
 /* 
 
 ███████  ██████   ██████  ████████ ███████ ██████  
@@ -1330,14 +1334,13 @@ hr {
 /* Container for project description */
 .project-description-container {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: center;
   justify-content: flex-start;
   background: var(--color-bg-project-description);
   padding: var(--padding-medium);
   width: 100%;
-  margin-top: 1rem;
-  margin-bottom: 1rem;
+  gap: 1rem;
 }
 
 .one-fifth,
@@ -1827,6 +1830,9 @@ to keep your styles reusable and consistent.
   .project-image-container,
   .project-description-container {
     flex-direction: row;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    gap: 0rem;
   }
 
   .project-subtitle-inverted {
