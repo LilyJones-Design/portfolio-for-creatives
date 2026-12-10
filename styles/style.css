@@ -924,14 +924,15 @@ a.nav-link-primary:hover {
 /* BUTTON STYLE */
 
 .basic-button {
-  color: var(--);
+  color: #181c21;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 0.4rem 0.5rem;
-  border-color: #4d98c5;
+  border-color: #181c21;
   border-width: 2px;
   border-style: solid;
+  box-shadow: 5px 5px #181c21;
 }
 
 hr {
