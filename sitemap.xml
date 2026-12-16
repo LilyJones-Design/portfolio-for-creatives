@@ -1,4 +1,63 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://lilyjones.ca/</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/work.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/archive.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/about.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/project-faze.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/project-beyond-the-veil.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/project-artik.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/project-hel.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/project-verso-amie.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/project-bedrock.html</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://lilyjones.ca/assets/about/lily-jones-resume.pdf</loc>
+       <lastmod>2026-12-16T22:20:55+00:00</lastmod>
+       <priority>0.5120</priority>
+  </url>
+</urlset>
 
 <!-- 
 
@@ -42,140 +101,4 @@ For comprehensive SEO resources tailored for designers, including sitemap best p
 
 🔄 Remember: This is a REPLACE workflow, not an EDIT workflow!
 -->
-
-
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url>
-<loc>https://lilyjones.ca/</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>1.0000</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/index.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/play.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/about.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.8000</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-faze.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-beyond-the-veil.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-artik.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-hel.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-verso-amie.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-bedrock.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.6400</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-lightbox.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.5120</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/project-full-width.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.5120</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/components.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.5120</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/sketchbook.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/resume.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/404.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/sitemap.xml</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/illustration.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-titles-below.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-sidebar.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-sidebar-masonry.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-clean.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-padded.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-grayscale.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-<url>
-<loc>https://lilyjones.ca/work-ghost.html</loc>
-<lastmod>2026-10-29T22:11:17+00:00</lastmod>
-<priority>0.4096</priority>
-</url>
-</urlset>
-
-
 
