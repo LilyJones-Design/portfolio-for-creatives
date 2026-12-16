@@ -126,7 +126,7 @@
   --h6-color: #181c21;
   /* Special Text Colours */
   --color-text-holding-title: #ffffff;
-  --color-text-project-category: #4d98c5;
+  --color-text-project-category: #83c6ef;
   --color-text-project-description: #181c21;
   --color-text-project-sidebar: #181c21;
   --color-text-project-title: #181c21;
@@ -481,7 +481,7 @@ h4 {
 }
 
 h5 {
-  font-size: 0.8 rem;
+  font-size: 0.8rem;
   font-family: var(--font-family-subheading);
   line-height: 1.2;
   margin-top: 0.5rem;
@@ -517,7 +517,7 @@ em {
 }
 
 sup {
-  font-size: 0.6em; /* smaller than the surrounding text */
+  font-size: 0.6rem; /* smaller than the surrounding text */
   vertical-align: super; /* ensures it sits above the baseline */
   font-weight: normal; /* optional: adjust weight */
 }
@@ -639,9 +639,10 @@ sup {
   align-items: center;
   justify-content: center;
   padding: 0.4rem 0.5rem;
-  border-color: #4d98c5;
-  border-width: 2px;
+  border-color: #83c6ef;
+  border-width: 1.5px;
   border-style: solid;
+  font-size: 0.7rem;
 }
 
 /*
