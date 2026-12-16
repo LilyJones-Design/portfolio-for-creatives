@@ -665,10 +665,10 @@ sup {
 a:link {
   color: var(--color-link);
   text-decoration: none; /* Removes underline */
-  background-image: linear-gradient(#83c6ef, #83c6ef);
-  background-size: 0% 100%;
-  background-repeat: no-repeat;
-  transition: background-size 0.3s ease;
+  /* background-image: linear-gradient(#83c6ef, #83c6ef); */
+  /* background-size: 0% 100%; */
+  /* background-repeat: no-repeat; */
+  /* transition: background-size 0.3s ease; */
 }
 
 /* Visited link — after a user clicks and returns */
@@ -698,7 +698,7 @@ a:active {
 /* These are custom styles for specific types of navigation links             */
 /* -------------------------------------------------------------------------- */
 
-a.nav-link-primary {
+a.text-link-effect {
   color: var(--color-nav-link);
   font-family: var(--font-family-subheading);
   background-image: linear-gradient(#83c6ef, #83c6ef);
@@ -706,7 +706,7 @@ a.nav-link-primary {
   background-repeat: no-repeat;
   transition: background-size 0.3s ease;
 }
-a.nav-link-primary:hover {
+a.text-link-effect:hover {
   color: var(--color-nav-link-hover);
   font-family: var(--font-family-subheading);
   background-size: 100% 100%;
